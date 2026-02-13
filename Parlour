@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Glow Beauty Parlour</title>
+</head>
+<body style="font-family: Arial; background-color:#fff0f5; margin:0;">
+
+    <!-- Header -->
+    <div style="background-color:#d63384; color:white; padding:20px; text-align:center;">
+        <h1>Glow Beauty Parlour</h1>
+        <p>Feel Beautiful. Be Confident.</p>
+    </div>
+
+    <!-- Navigation -->
+    <div style="background-color:#f8c8dc; padding:10px; text-align:center;">
+        <a href="#home" style="margin:15px;">Home</a>
+        <a href="#services" style="margin:15px;">Services</a>
+        <a href="#about" style="margin:15px;">About</a>
+        <a href="#contact" style="margin:15px;">Contact</a>
+    </div>
+
+    <!-- Home Section -->
+    <div id="home" style="padding:20px;">
+        <h2>Welcome to Glow Beauty Parlour</h2>
+        <p>We provide professional beauty services to make you look and feel amazing.</p>
+    </div>
+
+    <!-- Services Section -->
+    <div id="services" style="padding:20px; background-color:#ffe6f0;">
+        <h2>Our Services</h2>
+        <ul>
+            <li>Facial & Cleanup</li>
+            <li>Bridal Makeup</li>
+            <li>Hair Cut & Styling</li>
+            <li>Manicure & Pedicure</li>
+            <li>Waxing & Threading</li>
+        </ul>
+    </div>
+
+    <!-- About Section -->
+    <div id="about" style="padding:20px;">
+        <h2>About Us</h2>
+        <p>
+            Glow Beauty Parlour is dedicated to providing high-quality beauty treatments
+            with experienced professionals and premium products.
+        </p>
+    </div>
+
+    <!-- Contact Section -->
+    <div id="contact" style="padding:20px; background-color:#ffe6f0;">
+        <h2>Contact Us</h2>
+        <p>📍 Location: Your City</p>
+        <p>📞 Phone: 9876543210</p>
+        <p>📧 Email: glowbeauty@gmail.com</p>
+    </div>
+
+    <!-- Footer -->
+    <div style="background-color:#d63384; color:white; text-align:center; padding:10px;">
+        <p>© 2026 Glow Beauty Parlour. All Rights Reserved.</p>
+    </div>
+
+</body>
+</html>
